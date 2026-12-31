@@ -1,0 +1,10 @@
+name = "Chain.Love"
+vendor = "Chain.Love"
+endpoint = "https://app.chain.love/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://www.chain.love/mcp-gateway"
+category = "search"
+blurb = "Finds blockchain infrastructure providers by network and service. Some connected tools require separate credentials."
+official = true
+maintainer = false
